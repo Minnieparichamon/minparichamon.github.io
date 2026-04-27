@@ -1,109 +1,333 @@
-Minnie ✦
-About
-Experience
-Contact
-Content · Video · Translator
-Hello, I'm
-Minnie Parichamon
-Thai translator and content specialist with 5+ years at the intersection of content creation and localization. I don't just translate — I localize with a creator's eye.
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Minnie Parichamon — Content · Video · Translator</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --rose: #f4c2c2; --peach: #fde8d8; --lavender: #e8dff5;
+    --mint: #d4f0e8; --butter: #fdf3d0; --blush: #fce4ec;
+    --text: #2c2520; --muted: #7a6e6a; --light: #fdf9f7;
+    --white: #ffffff; --accent: #d4847a;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { font-family: 'DM Sans', sans-serif; color: var(--text); background: var(--light); overflow-x: hidden; }
 
-See my work ↓
-Get in touch
-scroll
-MP
-Add your photo here
+  nav { position: fixed; top: 0; width: 100%; z-index: 100; padding: 1.2rem 3rem; display: flex; justify-content: space-between; align-items: center; background: rgba(253,249,247,0.88); backdrop-filter: blur(12px); border-bottom: 1px solid rgba(212,132,122,0.15); }
+  .nav-logo { font-family: 'Playfair Display', serif; font-size: 1.3rem; color: var(--text); text-decoration: none; }
+  .nav-links { display: flex; gap: 2.5rem; list-style: none; }
+  .nav-links a { font-size: 0.85rem; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); text-decoration: none; transition: color 0.2s; }
+  .nav-links a:hover { color: var(--accent); }
 
-About me
+  #hero { min-height: 100vh; display: flex; align-items: center; padding: 8rem 3rem 4rem; position: relative; overflow: hidden; }
+  .hero-bg { position: absolute; inset: 0; z-index: 0; background: linear-gradient(135deg, #fdf9f7 0%, #fde8d8 40%, #fce4ec 70%, #e8dff5 100%); }
+  .blob { position: absolute; border-radius: 50%; filter: blur(60px); opacity: 0.45; animation: float 8s ease-in-out infinite; }
+  .blob-1 { width: 400px; height: 400px; background: var(--rose); top: -80px; right: -80px; }
+  .blob-2 { width: 300px; height: 300px; background: var(--lavender); bottom: 80px; right: 200px; animation-delay: 2s; }
+  .blob-3 { width: 250px; height: 250px; background: var(--mint); bottom: -60px; left: 100px; animation-delay: 4s; }
+  @keyframes float { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-20px); } }
+  .hero-content { position: relative; z-index: 1; max-width: 750px; }
+  .hero-tag { display: inline-block; font-size: 0.78rem; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent); background: rgba(244,194,194,0.3); padding: 0.4rem 1rem; border-radius: 50px; margin-bottom: 1.5rem; animation: fadeUp 0.8s ease both; }
+  .hero-name { font-family: 'Playfair Display', serif; font-size: clamp(3rem, 7vw, 5.5rem); line-height: 1.05; font-weight: 400; animation: fadeUp 0.8s ease 0.15s both; }
+  .hero-name em { font-style: italic; color: var(--accent); }
+  .hero-desc { margin-top: 1.5rem; font-size: 1.05rem; line-height: 1.75; color: var(--muted); max-width: 520px; font-weight: 300; animation: fadeUp 0.8s ease 0.3s both; }
+  .hero-cta { margin-top: 2.5rem; display: flex; gap: 1rem; flex-wrap: wrap; animation: fadeUp 0.8s ease 0.45s both; }
+  .btn { display: inline-flex; align-items: center; padding: 0.85rem 2rem; border-radius: 50px; font-size: 0.9rem; font-weight: 500; text-decoration: none; transition: all 0.25s; border: none; cursor: pointer; }
+  .btn-primary { background: var(--accent); color: white; box-shadow: 0 4px 20px rgba(212,132,122,0.35); }
+  .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 8px 28px rgba(212,132,122,0.45); }
+  .btn-outline { background: transparent; color: var(--text); border: 1.5px solid rgba(44,37,32,0.25); }
+  .btn-outline:hover { border-color: var(--accent); color: var(--accent); transform: translateY(-2px); }
+  .hero-scroll { position: absolute; bottom: 2.5rem; left: 50%; transform: translateX(-50%); z-index: 1; color: var(--muted); font-size: 0.75rem; letter-spacing: 0.1em; text-transform: uppercase; text-align: center; animation: bounce 2s ease-in-out infinite; }
+  .hero-scroll::after { content: ''; display: block; margin: 0.5rem auto 0; width: 1px; height: 40px; background: var(--muted); opacity: 0.5; }
+  @keyframes bounce { 0%, 100% { transform: translateX(-50%) translateY(0); } 50% { transform: translateX(-50%) translateY(6px); } }
+  @keyframes fadeUp { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: translateY(0); } }
 
-Where creativity meets precision
-I sit at the intersection of content creation and localization — and that combination is rare.
+  section { padding: 6rem 3rem; }
+  .section-label { font-size: 0.75rem; font-weight: 500; letter-spacing: 0.15em; text-transform: uppercase; color: var(--accent); margin-bottom: 0.75rem; }
+  .section-title { font-family: 'Playfair Display', serif; font-size: clamp(2rem, 4vw, 3rem); font-weight: 400; line-height: 1.15; color: var(--text); margin-bottom: 3rem; }
+  .section-title em { font-style: italic; color: var(--accent); }
+  .container { max-width: 1100px; margin: 0 auto; }
 
-On the content side: I've spent 5+ years writing, editing video, shooting, and developing content strategy for brands. I know how audiences consume content, what makes them stop scrolling, and what makes them feel something.
+  #about { background: var(--white); }
+  .about-grid { display: grid; grid-template-columns: 1fr 1.5fr; gap: 5rem; align-items: start; }
+  .about-visual { position: relative; aspect-ratio: 3/4; border-radius: 60% 40% 55% 45% / 50% 60% 40% 50%; background: linear-gradient(145deg, var(--rose) 0%, var(--lavender) 60%, var(--peach) 100%); overflow: hidden; animation: morphBlob 10s ease-in-out infinite; }
+  @keyframes morphBlob { 0%,100%{border-radius:60% 40% 55% 45%/50% 60% 40% 50%}33%{border-radius:40% 60% 45% 55%/60% 40% 60% 40%}66%{border-radius:55% 45% 60% 40%/40% 55% 45% 60%} }
+  .about-avatar-placeholder { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+  .avatar-circle { width: 100px; height: 100px; border-radius: 50%; background: rgba(255,255,255,0.6); display: flex; align-items: center; justify-content: center; font-family: 'Playfair Display', serif; font-size: 2rem; font-style: italic; color: var(--accent); }
+  .avatar-hint { font-size: 0.7rem; letter-spacing: 0.1em; text-transform: uppercase; color: rgba(44,37,32,0.5); margin-top: 0.75rem; text-align: center; }
+  .about-text p { font-size: 1rem; line-height: 1.85; color: var(--muted); font-weight: 300; margin-bottom: 1.2rem; }
+  .about-text p strong { color: var(--text); font-weight: 500; }
+  .spec-list { list-style: none; margin: 1.5rem 0; }
+  .spec-list li { padding: 0.4rem 0; font-size: 0.95rem; color: var(--muted); font-weight: 300; border-bottom: 1px solid rgba(244,194,194,0.25); }
+  .spec-list li::before { content: '— '; color: var(--accent); font-weight: 500; }
+  .skills-row { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 2rem; }
+  .skill-tag { padding: 0.4rem 1rem; border-radius: 50px; font-size: 0.82rem; font-weight: 500; background: var(--blush); color: var(--accent); border: 1px solid rgba(212,132,122,0.2); }
 
-On the translation side: my dubbing work covers drama series and documentary content. Drama translation demands emotional accuracy and natural spoken rhythm. Documentary translation demands factual precision and authoritative tone. Switching between the two has sharpened my sensitivity to register and context in ways that single-format experience can't.
+  #experience { background: var(--light); }
+  .timeline { position: relative; }
+  .timeline::before { content: ''; position: absolute; left: 16px; top: 0; bottom: 0; width: 1px; background: linear-gradient(to bottom, var(--rose), var(--lavender), transparent); }
+  .timeline-item { padding: 0 0 3rem 3.5rem; position: relative; opacity: 0; transform: translateX(-20px); transition: opacity 0.6s ease, transform 0.6s ease; }
+  .timeline-item.visible { opacity: 1; transform: translateX(0); }
+  .timeline-dot { position: absolute; left: 8px; top: 6px; width: 18px; height: 18px; border-radius: 50%; background: var(--white); border: 2px solid var(--rose); box-shadow: 0 0 0 4px rgba(244,194,194,0.2); }
+  .exp-card { background: var(--white); border-radius: 20px; padding: 1.8rem; border: 1px solid rgba(244,194,194,0.3); transition: transform 0.25s, box-shadow 0.25s; }
+  .exp-card:hover { transform: translateY(-4px); box-shadow: 0 12px 36px rgba(244,194,194,0.25); }
+  .exp-top { display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1rem; }
+  .exp-title { font-family: 'Playfair Display', serif; font-size: 1.2rem; font-weight: 600; color: var(--text); }
+  .exp-company { font-size: 0.9rem; font-weight: 500; color: var(--accent); margin-top: 0.25rem; }
+  .exp-date { font-size: 0.75rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); background: var(--butter); padding: 0.3rem 0.8rem; border-radius: 50px; white-space: nowrap; }
+  .exp-bullets { list-style: none; }
+  .exp-bullets li { position: relative; padding: 0.3rem 0 0.3rem 1.2rem; font-size: 0.92rem; line-height: 1.65; color: var(--muted); font-weight: 300; }
+  .exp-bullets li::before { content: '·'; position: absolute; left: 0; color: var(--accent); font-size: 1.2rem; line-height: 1.4; }
+  .exp-tags { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-top: 1.2rem; }
+  .exp-tag { font-size: 0.75rem; padding: 0.25rem 0.7rem; border-radius: 50px; background: var(--lavender); color: #7a5fa0; }
 
-As an FPS gamer, I apply that same precision to game localization — understanding player mindset, in-game tone, and what makes Thai dialogue feel native rather than translated.
+  #contact { background: var(--white); text-align: center; }
+  .contact-inner { max-width: 580px; margin: 0 auto; }
+  .contact-subtitle { font-size: 1rem; line-height: 1.7; color: var(--muted); font-weight: 300; margin-bottom: 3rem; }
+  .contact-links { display: flex; justify-content: center; gap: 1.5rem; flex-wrap: wrap; }
+  .contact-card { display: flex; flex-direction: column; align-items: center; gap: 0.4rem; padding: 1.5rem 2rem; border-radius: 20px; background: var(--light); border: 1px solid rgba(244,194,194,0.3); text-decoration: none; color: var(--text); min-width: 160px; transition: transform 0.25s, box-shadow 0.25s; }
+  .contact-card:hover { transform: translateY(-4px); box-shadow: 0 12px 32px rgba(212,132,122,0.2); }
+  .contact-icon { width: 48px; height: 48px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.3rem; margin-bottom: 0.2rem; }
+  .icon-email { background: var(--blush); }
+  .icon-linkedin { background: var(--lavender); }
+  .contact-card-label { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--muted); }
+  .contact-card-value { font-size: 0.85rem; font-weight: 500; color: var(--text); word-break: break-all; text-align: center; }
 
-EN → TH dubbing & voice-over scripts
-Documentary & factual content translation
-Drama & series subtitle adaptation
-Tone-sensitive translation for entertainment brands
-Content Strategy
-Video Production
-EN → TH Translation
-Dubbing Scripts
-Subtitling
-Script Writing
-Social Media
-Game Localization
-Where I've been
+  footer { padding: 2rem 3rem; text-align: center; border-top: 1px solid rgba(244,194,194,0.2); font-size: 0.8rem; color: var(--muted); }
 
-Experience & Journey
-Content Marketing
-Healthy Solutions Co., Ltd. · Full-time
-Sep 2022 – Present
-Lead content strategy and execution across multiple social media channels and company websites within the medical business group.
-Oversee content planning, brand messaging, and promotional campaigns for multiple brands to ensure consistency and performance alignment.
-Conduct in-depth medical and health-related research to ensure content accuracy, credibility, and regulatory compliance.
-Develop content frameworks, scripts, and storyboards for video and multimedia production in collaboration with internal teams.
-Coordinate cross-functionally with marketing, creative, and production teams to drive content quality and efficiency.
-Content Strategy
-Social Media
-Video Production
-Brand Messaging
-Medical Content
-Freelance Dubbing Translator
-Via Agency · Freelance
-Jun 2018 – Dec 2023
-Translate Thai dubbing scripts for TV series, films, and documentaries, ensuring linguistic and cultural accuracy.
-Preserve original tone, emotion, and narrative intent while adapting scripts for natural listening flow.
-Review and refine translated scripts to enhance clarity, pacing, and audience engagement.
-EN → TH
-Dubbing
-TV Series
-Documentary
-Localization
-Content Writer
-Chilindo Co., Ltd. · Full-time
-Jan 2020 – Jan 2022
-Develop and manage content for multi-platform digital campaigns including Facebook, Instagram, YouTube, TikTok, Google Ads, and Facebook Ads.
-Write, edit, and optimize product descriptions and promotional content to improve customer understanding and conversion.
-Collaborate with video and graphic design teams to align content messaging with visuals and posting schedules.
-Analyze content performance and engagement metrics to continuously improve effectiveness.
-Translate marketing materials, advertisements, and product manuals from English to Thai.
-Copywriting
-Digital Campaigns
-TikTok
-EN → TH
-Analytics
-Freelance Writer
-Ookbee / Ookbee U · Freelance
-Dec 2018 – May 2019
-Create editorial content on anime, games, TV series, and films for digital publishing platforms.
-Research industry trends and propose content topics aligned with audience interests.
-Structure content outlines based on research and editorial objectives.
-Editorial
-Entertainment
-Anime & Games
-Content Writer
-Punpromotion Co., Ltd. · Full-time
-Jun 2018 – Oct 2018
-Create promotional and product review content for social media and digital platforms.
-Identify trending products and campaigns to maximize audience engagement.
-Conduct on-site photography to support content storytelling.
-Edit and proofread content prior to publication, collaborating with marketing and design teams.
-Social Media
-Photography
-Product Review
-Let's connect
+  @media (max-width: 768px) {
+    nav { padding: 1rem 1.5rem; } .nav-links { gap: 1.2rem; }
+    section { padding: 4rem 1.5rem; } #hero { padding: 7rem 1.5rem 3rem; }
+    .about-grid { grid-template-columns: 1fr; gap: 2.5rem; }
+    .about-visual { max-width: 200px; margin: 0 auto; aspect-ratio: 1; }
+  }
+</style>
+</head>
+<body>
 
-Say hello 👋
-Open to new projects, collaborations, or just a good conversation. Drop me a message and I'll get back to you!
+<nav>
+  <a href="#hero" class="nav-logo">Minnie ✦</a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
 
-📧
-Email
-Parichamon.cm@gmail.com
-💼
-LinkedIn
-minparichamon
-© 2025 Minnie Parichamon · Crafted with love ✦
+<section id="hero">
+  <div class="hero-bg"></div>
+  <div class="blob blob-1"></div>
+  <div class="blob blob-2"></div>
+  <div class="blob blob-3"></div>
+  <div class="hero-content">
+    <span class="hero-tag">Content · Video · Translator</span>
+    <h1 class="hero-name">Hello, I'm<br><em>Minnie</em> Parichamon</h1>
+    <p class="hero-desc">Thai translator and content specialist with 5+ years at the intersection of content creation and localization. I don't just translate — I localize with a creator's eye.</p>
+    <div class="hero-cta">
+      <a href="#experience" class="btn btn-primary">See my work ↓</a>
+      <a href="#contact" class="btn btn-outline">Get in touch</a>
+    </div>
+  </div>
+  <div class="hero-scroll">scroll</div>
+</section>
+
+<section id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-visual">
+        <div class="about-avatar-placeholder">
+          <div class="avatar-circle">MP</div>
+          <p class="avatar-hint">Add your photo here</p>
+        </div>
+      </div>
+      <div class="about-text">
+        <p class="section-label">About me</p>
+        <h2 class="section-title">Where creativity meets <em>precision</em></h2>
+        <p>I sit at the intersection of content creation and localization — and that combination is rare.</p>
+        <p>On the <strong>content side</strong>: I've spent 5+ years writing, editing video, shooting, and developing content strategy for brands. I know how audiences consume content, what makes them stop scrolling, and what makes them feel something.</p>
+        <p>On the <strong>translation side</strong>: my dubbing work covers drama series and documentary content. Drama translation demands emotional accuracy and natural spoken rhythm. Documentary translation demands factual precision and authoritative tone. Switching between the two has sharpened my sensitivity to register and context in ways that single-format experience can't.</p>
+        <p>As an FPS gamer, I apply that same precision to game localization — understanding player mindset, in-game tone, and what makes Thai dialogue feel native rather than translated.</p>
+        <ul class="spec-list">
+          <li>EN → TH dubbing &amp; voice-over scripts</li>
+          <li>Documentary &amp; factual content translation</li>
+          <li>Drama &amp; series subtitle adaptation</li>
+          <li>Tone-sensitive translation for entertainment brands</li>
+        </ul>
+        <div class="skills-row">
+          <span class="skill-tag">Content Strategy</span>
+          <span class="skill-tag">Video Production</span>
+          <span class="skill-tag">EN → TH Translation</span>
+          <span class="skill-tag">Dubbing Scripts</span>
+          <span class="skill-tag">Subtitling</span>
+          <span class="skill-tag">Script Writing</span>
+          <span class="skill-tag">Social Media</span>
+          <span class="skill-tag">Game Localization</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="container">
+    <p class="section-label">Where I've been</p>
+    <h2 class="section-title">Experience &amp; <em>Journey</em></h2>
+    <div class="timeline">
+
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="exp-card">
+          <div class="exp-top">
+            <div>
+              <div class="exp-title">Content Marketing</div>
+              <div class="exp-company">Healthy Solutions Co., Ltd. · Full-time</div>
+            </div>
+            <span class="exp-date">Sep 2022 – Present</span>
+          </div>
+          <ul class="exp-bullets">
+            <li>Lead content strategy and execution across multiple social media channels and company websites within the medical business group.</li>
+            <li>Oversee content planning, brand messaging, and promotional campaigns for multiple brands to ensure consistency and performance alignment.</li>
+            <li>Conduct in-depth medical and health-related research to ensure content accuracy, credibility, and regulatory compliance.</li>
+            <li>Develop content frameworks, scripts, and storyboards for video and multimedia production in collaboration with internal teams.</li>
+            <li>Coordinate cross-functionally with marketing, creative, and production teams to drive content quality and efficiency.</li>
+          </ul>
+          <div class="exp-tags">
+            <span class="exp-tag">Content Strategy</span><span class="exp-tag">Social Media</span>
+            <span class="exp-tag">Video Production</span><span class="exp-tag">Brand Messaging</span>
+            <span class="exp-tag">Medical Content</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="exp-card">
+          <div class="exp-top">
+            <div>
+              <div class="exp-title">Freelance Dubbing Translator</div>
+              <div class="exp-company">Via Agency · Freelance</div>
+            </div>
+            <span class="exp-date">Jun 2018 – Dec 2023</span>
+          </div>
+          <ul class="exp-bullets">
+            <li>Translate Thai dubbing scripts for TV series, films, and documentaries, ensuring linguistic and cultural accuracy.</li>
+            <li>Preserve original tone, emotion, and narrative intent while adapting scripts for natural listening flow.</li>
+            <li>Review and refine translated scripts to enhance clarity, pacing, and audience engagement.</li>
+          </ul>
+          <div class="exp-tags">
+            <span class="exp-tag">EN → TH</span><span class="exp-tag">Dubbing</span>
+            <span class="exp-tag">TV Series</span><span class="exp-tag">Documentary</span>
+            <span class="exp-tag">Localization</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="exp-card">
+          <div class="exp-top">
+            <div>
+              <div class="exp-title">Content Writer</div>
+              <div class="exp-company">Chilindo Co., Ltd. · Full-time</div>
+            </div>
+            <span class="exp-date">Jan 2020 – Jan 2022</span>
+          </div>
+          <ul class="exp-bullets">
+            <li>Develop and manage content for multi-platform digital campaigns including Facebook, Instagram, YouTube, TikTok, Google Ads, and Facebook Ads.</li>
+            <li>Write, edit, and optimize product descriptions and promotional content to improve customer understanding and conversion.</li>
+            <li>Collaborate with video and graphic design teams to align content messaging with visuals and posting schedules.</li>
+            <li>Analyze content performance and engagement metrics to continuously improve effectiveness.</li>
+            <li>Translate marketing materials, advertisements, and product manuals from English to Thai.</li>
+          </ul>
+          <div class="exp-tags">
+            <span class="exp-tag">Copywriting</span><span class="exp-tag">Digital Campaigns</span>
+            <span class="exp-tag">TikTok</span><span class="exp-tag">EN → TH</span>
+            <span class="exp-tag">Analytics</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="exp-card">
+          <div class="exp-top">
+            <div>
+              <div class="exp-title">Freelance Writer</div>
+              <div class="exp-company">Ookbee / Ookbee U · Freelance</div>
+            </div>
+            <span class="exp-date">Dec 2018 – May 2019</span>
+          </div>
+          <ul class="exp-bullets">
+            <li>Create editorial content on anime, games, TV series, and films for digital publishing platforms.</li>
+            <li>Research industry trends and propose content topics aligned with audience interests.</li>
+            <li>Structure content outlines based on research and editorial objectives.</li>
+          </ul>
+          <div class="exp-tags">
+            <span class="exp-tag">Editorial</span><span class="exp-tag">Entertainment</span>
+            <span class="exp-tag">Anime &amp; Games</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="exp-card">
+          <div class="exp-top">
+            <div>
+              <div class="exp-title">Content Writer</div>
+              <div class="exp-company">Punpromotion Co., Ltd. · Full-time</div>
+            </div>
+            <span class="exp-date">Jun 2018 – Oct 2018</span>
+          </div>
+          <ul class="exp-bullets">
+            <li>Create promotional and product review content for social media and digital platforms.</li>
+            <li>Identify trending products and campaigns to maximize audience engagement.</li>
+            <li>Conduct on-site photography to support content storytelling.</li>
+            <li>Edit and proofread content prior to publication, collaborating with marketing and design teams.</li>
+          </ul>
+          <div class="exp-tags">
+            <span class="exp-tag">Social Media</span><span class="exp-tag">Photography</span>
+            <span class="exp-tag">Product Review</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="container">
+    <div class="contact-inner">
+      <p class="section-label">Let's connect</p>
+      <h2 class="section-title">Say <em>hello</em> 👋</h2>
+      <p class="contact-subtitle">Open to new projects, collaborations, or just a good conversation. Drop me a message and I'll get back to you!</p>
+      <div class="contact-links">
+        <a href="mailto:Parichamon.cm@gmail.com" class="contact-card">
+          <div class="contact-icon icon-email">📧</div>
+          <span class="contact-card-label">Email</span>
+          <span class="contact-card-value">Parichamon.cm@gmail.com</span>
+        </a>
+        <a href="https://www.linkedin.com/in/minparichamon/" target="_blank" class="contact-card">
+          <div class="contact-icon icon-linkedin">💼</div>
+          <span class="contact-card-label">LinkedIn</span>
+          <span class="contact-card-value">minparichamon</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer><p>© 2025 Minnie Parichamon · Crafted with love ✦</p></footer>
+
+<script>
+  const obs = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+  }, { threshold: 0.1 });
+  document.querySelectorAll('.timeline-item').forEach(el => obs.observe(el));
+</script>
+</body>
+</html>
